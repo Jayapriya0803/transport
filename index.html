@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perumal Transport | Private Chauffeur & Airport Transfers in Singapore</title>
+<meta name="description" content="Perumal Transport — private chauffeur, airport transfers, hourly hire and group transport in Singapore. Available 24/7. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0b2545; --ink-2:#13315c; --paper:#f4f8fb; --line:#dbe5ee;
+    --gold:#0fa3a3; --gold-2:#5fd3c8; --accent:#ff8a3d; --muted:#5b6b7f; --white:#fff;
+    --serif:'Outfit',system-ui,sans-serif; --r:14px; --sans:'Inter',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block;max-width:100%}
+  .wrap{width:min(1200px,92%);margin-inline:auto}
+  .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:99}
+
+  /* Header */
+  header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+  header.scrolled{background:rgba(11,37,69,.97);box-shadow:0 2px 20px rgba(0,0,0,.25)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:78px;color:#fff}
+  .logo{display:flex;align-items:center;gap:.7rem}
+  .logo-mark{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--accent));display:grid;place-items:center;font-family:var(--serif);font-size:1.4rem;color:#fff;font-weight:800}
+  .logo-text{font-family:var(--serif);font-size:1.3rem;letter-spacing:.06em;font-weight:800;line-height:1.1}
+  .logo-text small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.35em;color:var(--gold-2);font-weight:500}
+  .menu{display:flex;gap:2rem;list-style:none;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+  .menu a{opacity:.85;transition:opacity .2s,color .2s}.menu a:hover{opacity:1;color:var(--gold-2)}
+  .nav-cta{display:flex;gap:.8rem;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.6rem;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;border:1px solid transparent;border-radius:999px;cursor:pointer;transition:all .25s;font-family:var(--sans)}
+  .btn-gold{background:var(--accent);color:#fff}.btn-gold:hover{background:#f07423}
+  .btn-line{border-color:rgba(255,255,255,.5);color:#fff}.btn-line:hover{background:#fff;color:var(--ink)}
+  .btn-dark{background:var(--ink);color:#fff}.btn-dark{background:var(--gold)}.btn-dark:hover{background:#0b8a8a}
+  .btn-wa{background:#25D366;color:#fff}.btn-wa:hover{background:#1ebe5a}
+  .burger{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+
+  /* Hero */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;overflow:hidden;
+    background:
+      linear-gradient(100deg,rgba(11,37,69,.95) 0%,rgba(11,37,69,.78) 45%,rgba(15,163,163,.35) 100%),
+      url('https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=2000&q=70') center/cover no-repeat,
+      linear-gradient(135deg,#0b2545,#13315c)}
+  .hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center;padding:120px 0 120px}
+  .eyebrow{font-size:.75rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold-2);margin-bottom:1.2rem;display:flex;align-items:center;gap:.8rem}
+  .eyebrow::before{content:"";width:40px;height:1px;background:var(--gold-2)}
+  h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.6rem,5.5vw,4.4rem);line-height:1.05;letter-spacing:-.02em;margin-bottom:1.4rem}
+  h1 em{color:var(--accent);font-style:normal}
+  .hero p.lead{font-size:1.1rem;color:rgba(255,255,255,.78);max-width:520px;margin-bottom:2rem;font-weight:300}
+  .hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+  .hero-stats{display:flex;gap:2.5rem;margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.15)}
+  .hero-stats b{display:block;font-family:var(--serif);font-size:2rem;color:var(--gold-2);font-weight:600}
+  .hero-stats span{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+
+  /* Booking */
+  .booking{background:#fff;color:var(--ink);padding:2rem;border-radius:22px;border-top:5px solid var(--accent);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+  .booking h2{font-family:var(--serif);font-size:1.8rem;font-weight:600;margin-bottom:.2rem}
+  .booking .sub{font-size:.82rem;color:var(--muted);margin-bottom:1.2rem}
+  .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--paper);padding:4px;border-radius:12px;margin-bottom:1.2rem}
+  .tab{padding:.65rem .3rem;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;background:none;border:0;cursor:pointer;color:var(--muted);font-family:var(--sans);font-weight:500}
+  .tab{border-radius:9px}
+  .tab.active{background:var(--gold);color:#fff}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+  .field{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.8rem}
+  .field label{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .field input,.field select,.field textarea{font:inherit;font-size:.92rem;padding:.7rem .8rem;border:1px solid var(--line);border-radius:10px;background:#f9fbfd;color:var(--ink);outline:none;transition:border-color .2s;width:100%}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}
+  .hidden{display:none!important}
+  .booking .btn{width:100%;justify-content:center;margin-top:.4rem}
+  .note{font-size:.72rem;color:var(--muted);margin-top:.8rem;text-align:center}
+
+  /* Notice band */
+  .band{background:linear-gradient(90deg,var(--gold),var(--ink-2));color:#fff;padding:1.4rem 0}
+  .band .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+  .band p{font-size:.95rem}.band p b{color:#fff;font-weight:500}
+
+  /* How it works */
+  .how{padding:0;position:relative;z-index:2;margin-top:-50px}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;background:#fff;border-radius:22px;padding:1.6rem;box-shadow:0 20px 50px rgba(11,37,69,.12)}
+  .step{display:flex;gap:1rem;align-items:flex-start;padding:.6rem}
+  .step span{flex:none;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:1.2rem}
+  .step h4{font-family:var(--serif);font-size:1.1rem;margin-bottom:.2rem}
+  .step p{font-size:.88rem;color:var(--muted)}
+  @media (max-width:800px){.steps{grid-template-columns:1fr}}
+
+  /* Sections */
+  section{padding:110px 0}
+  .head{text-align:center;max-width:680px;margin:0 auto 4rem}
+  .head .eyebrow{justify-content:center;color:var(--gold)}
+  .head .eyebrow::before{background:var(--gold)}
+  h2.title{font-family:var(--serif);font-size:clamp(2rem,3.6vw,2.9rem);font-weight:800;letter-spacing:-.01em;line-height:1.1;margin-bottom:1rem}
+  .head p{color:var(--muted)}
+
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:2.4rem 2rem;transition:transform .3s,box-shadow .3s,border-color .3s;position:relative}
+  .card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.08);border-color:var(--gold)}
+  .card .ico{width:56px;height:56px;border-radius:14px;background:rgba(15,163,163,.1);display:grid;place-items:center;color:var(--gold);margin-bottom:1.4rem}
+  .card h3{font-family:var(--serif);font-size:1.3rem;font-weight:700;margin-bottom:.6rem}
+  .card p{color:var(--muted);font-size:.93rem}
+  .card .more{display:inline-block;margin-top:1.2rem;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);font-weight:500}
+
+  /* Fleet */
+  .fleet-sec{background:var(--ink);color:#fff}
+  .fleet-sec .head p{color:rgba(255,255,255,.6)}
+  .fleet{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .car{background:var(--ink-2);border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;transition:border-color .3s}
+  .car:hover{border-color:var(--gold)}
+  .car-img{aspect-ratio:16/10;background:radial-gradient(ellipse at 50% 85%,rgba(95,211,200,.3),transparent 60%),linear-gradient(180deg,#1a3d6b,#0e2a4d);display:grid;place-items:center;padding:1.5rem}
+  .car-img svg{width:85%;color:#d9dce3}
+  .car-body{padding:1.5rem 1.6rem 1.8rem}
+  .car-body .cls{font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-2)}
+  .car-body h3{font-family:var(--serif);font-size:1.35rem;font-weight:700;margin:.3rem 0 .8rem}
+  .specs{display:flex;gap:1.4rem;font-size:.82rem;color:rgba(255,255,255,.65);padding-top:.9rem;border-top:1px solid rgba(255,255,255,.08)}
+
+  /* VIP split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .split-img{aspect-ratio:4/5;background:
+      linear-gradient(180deg,transparent 50%,rgba(15,17,21,.6)),
+      url('https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=70') center/cover,
+      linear-gradient(135deg,#13315c,#0b2545);position:relative;border-radius:24px}
+  .split-img .badge{position:absolute;left:-1.5rem;bottom:2.5rem;border-radius:16px;background:var(--accent);color:#fff;padding:1.4rem 1.8rem;font-family:var(--serif)}
+  .split-img .badge b{display:block;font-size:2.4rem;line-height:1}
+  .split-img .badge span{font-family:var(--sans);font-size:.72rem;letter-spacing:.15em;text-transform:uppercase}
+  .split .eyebrow{color:var(--gold)}.split .eyebrow::before{background:var(--gold)}
+  .split p{color:var(--muted);margin-bottom:1.2rem}
+  .ticks{list-style:none;margin:1.6rem 0 2rem}
+  .ticks li{padding:.55rem 0 .55rem 2rem;position:relative;border-bottom:1px solid var(--line);font-size:.95rem}
+  .ticks li::before{content:"";position:absolute;left:0;top:50%;width:14px;height:8px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:translateY(-70%) rotate(-45deg)}
+
+  /* Why */
+  .why{background:#e6f4f4}
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+  .why-item{text-align:center;padding:1rem}
+  .why-item{background:#fff;border-radius:18px;padding:2rem 1.2rem}
+  .why-item b{display:block;font-family:var(--serif);font-size:2.6rem;color:var(--accent);font-weight:800;line-height:1}
+  .why-item h4{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin:.8rem 0 .4rem}
+  .why-item p{font-size:.88rem;color:var(--muted)}
+
+  /* Testimonials */
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .quote{background:#fff;padding:2.2rem;border-radius:18px;border:1px solid var(--line)}
+  .quote .stars{color:var(--accent);letter-spacing:.2em;margin-bottom:1rem}
+  .quote p{font-size:1rem;line-height:1.7;margin-bottom:1.4rem;color:#2b3a4d}
+  .quote cite{font-style:normal;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+  /* FAQ */
+  .faq{max-width:820px;margin:0 auto}
+  details{background:var(--paper);border-radius:14px;padding:1.2rem 1.5rem;margin-bottom:.8rem}
+  summary{cursor:pointer;font-family:var(--serif);font-size:1.15rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--gold);font-size:1.6rem;transition:transform .3s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--muted);margin-top:.8rem;padding-right:2rem}
+
+  /* CTA */
+  .cta{background:linear-gradient(120deg,rgba(11,37,69,.92),rgba(15,163,163,.85)),url('https://images.unsplash.com/photo-1565967511849-76a60a516170?auto=format&fit=crop&w=2000&q=70') center/cover,var(--ink);color:#fff;text-align:center}
+  .cta h2{font-family:var(--serif);font-size:clamp(2.2rem,4.5vw,3.4rem);font-weight:800;margin-bottom:1rem}
+  .cta p{color:rgba(255,255,255,.7);margin-bottom:2.2rem}
+  .cta .hero-actions{justify-content:center}
+
+  /* Footer */
+  footer{background:#071a33;color:rgba(255,255,255,.65);padding:80px 0 30px;font-size:.9rem}
+  .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:3rem;margin-bottom:3rem}
+  footer h5{color:#fff;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1.2rem;font-weight:500}
+  footer ul{list-style:none}footer li{margin-bottom:.6rem}
+  footer a:hover{color:var(--gold-2)}
+  footer .logo{color:#fff;margin-bottom:1.2rem}
+  .copy{border-top:1px solid rgba(255,255,255,.08);padding-top:1.6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.8rem}
+
+  .wa-float{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:60;transition:transform .2s}
+  .wa-float:hover{transform:scale(1.08)}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:1000px){
+    .hero-inner,.split{grid-template-columns:1fr;gap:3rem}
+    .services,.fleet,.quotes{grid-template-columns:1fr 1fr}
+    .why-grid{grid-template-columns:1fr 1fr}
+    .foot{grid-template-columns:1fr 1fr}
+    .menu,.nav-cta .btn-line{display:none}
+    .burger{display:block}
+    .menu.open{display:flex;flex-direction:column;position:absolute;top:78px;left:0;right:0;background:var(--ink);padding:1.5rem 4%;gap:1.2rem}
+    .split-img .badge{left:1rem}
+  }
+  @media (max-width:640px){
+    section{padding:80px 0}
+    .services,.fleet,.quotes,.why-grid,.foot,.grid2{grid-template-columns:1fr}
+    .tabs{grid-template-columns:1fr 1fr}.tab:nth-child(3){border-left:0;border-top:1px solid var(--line)}.tab:nth-child(4){border-top:1px solid var(--line)}
+    .hero-stats{gap:1.5rem}
+    .nav-cta .btn-gold{display:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Perumal Transport home">
+      <div class="logo-mark">P</div>
+      <div class="logo-text">PERUMAL<small>TRANSPORT · SG</small></div>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#fleet">Our Fleet</a></li>
+      <li><a href="#vip">Corporate & VIP</a></li>
+      <li><a href="#faq">FAQs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+6580000000" class="btn btn-line">+65 8000 0000</a>
+      <a href="#book" class="btn btn-gold">Book Now</a>
+      <button class="burger" id="burger" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO + BOOKING -->
+<section class="hero" id="book">
+  <div class="wrap hero-inner">
+    <div class="reveal">
+      <div class="eyebrow">Singapore · Since day one, on time</div>
+      <h1>Comfortable rides<br>across <em>Singapore</em>,<br>any time of day.</h1>
+      <p class="lead">Perumal Transport takes you from Changi to your hotel, office or home — and anywhere in between. Friendly drivers, clean cars and one fixed price agreed before you ride.</p>
+      <div class="hero-actions">
+        <a href="#fleet" class="btn btn-line">View Our Fleet</a>
+        <a href="https://wa.me/6580000000" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp Us</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>24/7</b><span>Available</span></div>
+        <div><b>10k+</b><span>Trips completed</span></div>
+        <div><b>4.9★</b><span>Customer rating</span></div>
+      </div>
+    </div>
+
+    <form class="booking reveal" id="bookingForm" novalidate>
+      <h2>Get a quick quote</h2>
+      <p class="sub">Fill in your trip details — we reply on WhatsApp with the price, usually within minutes.</p>
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab active" data-type="Airport Arrival">Arrival</button>
+        <button type="button" class="tab" data-type="Airport Departure">Departure</button>
+        <button type="button" class="tab" data-type="Point-to-Point">Point to Point</button>
+        <button type="button" class="tab" data-type="Hourly Hire">Hourly</button>
+      </div>
+
+      <div class="grid2">
+        <div class="field"><label for="name">Passenger name</label><input id="name" required placeholder="Full name"></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" type="tel" required placeholder="+65 ..."></div>
+      </div>
+      <div class="field"><label for="vehicle">Vehicle</label>
+        <select id="vehicle">
+          <option>Toyota Alphard / Vellfire (6 pax)</option>
+          <option>Mercedes-Benz E-Class (3 pax)</option>
+          <option>Mercedes-Benz S-Class (3 pax)</option>
+          <option>Mercedes-Benz V-Class (6 pax)</option>
+          <option>Toyota Hiace (10–13 pax)</option>
+          <option>Coach / Mini Bus (Group)</option>
+        </select>
+      </div>
+      <div class="field"><label for="pickup" id="pickupLbl">Pickup</label><input id="pickup" required value="Changi Airport"></div>
+      <div class="field" id="dropWrap"><label for="drop" id="dropLbl">Destination</label><input id="drop" placeholder="Hotel, address or postal code"></div>
+      <div class="grid2">
+        <div class="field"><label for="date">Date</label><input id="date" type="date" required></div>
+        <div class="field"><label for="time">Time</label><input id="time" type="time" required></div>
+      </div>
+      <div class="grid2">
+        <div class="field" id="flightWrap"><label for="flight">Flight no.</label><input id="flight" placeholder="e.g. SQ 321"></div>
+        <div class="field hidden" id="hoursWrap"><label for="hours">Hours (min 3)</label><input id="hours" type="number" min="3" value="3"></div>
+        <div class="field"><label for="pax">Passengers / Bags</label><input id="pax" placeholder="e.g. 3 pax, 4 bags"></div>
+      </div>
+      <div class="field"><label for="notes">Notes (child seat, extra stops…)</label><textarea id="notes" rows="2"></textarea></div>
+      <button class="btn btn-dark" type="submit">Get My Quote on WhatsApp →</button>
+      <p class="note">Times in Singapore (SGT). Need a car within 3 hours? Call us directly.</p>
+    </form>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="steps">
+      <div class="step reveal"><span>1</span><div><h4>Tell us your trip</h4><p>Use the quote form or message us on WhatsApp.</p></div></div>
+      <div class="step reveal"><span>2</span><div><h4>Get a fixed price</h4><p>We confirm the fare and vehicle, with no hidden charges.</p></div></div>
+      <div class="step reveal"><span>3</span><div><h4>Sit back & ride</h4><p>Your driver's details arrive before pickup. Enjoy the ride.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Our services</div>
+      <h2 class="title">How can we move you today?</h2>
+      <p>From a single airport pickup to a fleet for your company event, Perumal Transport handles it with care and punctuality.</p>
+    </div>
+    <div class="services">
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 16l20-6-2-3-6 2-5-5-2 1 3 5-5 2-2-1-1 1 3 3z"/><path d="M3 21h18"/></svg></div>
+        <h3>Airport Transfers</h3>
+        <p>Meet & greet at Changi Airport and Seletar. We track your flight, so your chauffeur is waiting even if you land early or late.</p>
+        <a href="#book" class="more">Book transfer →</a>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Hourly Chauffeur</h3>
+        <p>A dedicated car and driver at your disposal for meetings, shopping or a full day out. Minimum 3 hours.</p>
+        <a href="#book" class="more">Hire by hour →</a>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a4 4 0 000-8h-4a4 4 0 010-8h6"/></svg></div>
+        <h3>Point-to-Point</h3>
+        <p>Fixed-fare rides anywhere on the island — hotels, offices, Sentosa, Marina Bay and more. No surge pricing.</p>
+        <a href="#book" class="more">Get a fare →</a>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></div>
+        <h3>Corporate Travel</h3>
+        <p>Monthly accounts for businesses, roadshows and visiting executives, with consolidated invoicing.</p>
+        <a href="#vip" class="more">Learn more →</a>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2.5 1-4.5 4-4.5"/></svg></div>
+        <h3>Group & Events</h3>
+        <p>Vans, mini buses and coaches for weddings, conferences, school trips and tour groups.</p>
+        <a href="#contact" class="more">Request quote →</a>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h13l3-4h2v8h-2l-3-4"/><circle cx="7" cy="17" r="2"/><circle cx="15" cy="17" r="2"/></svg></div>
+        <h3>Cross-Border to Malaysia</h3>
+        <p>Comfortable rides to Johor Bahru and beyond, with experienced drivers who know the checkpoints.</p>
+        <a href="#contact" class="more">Enquire →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLEET -->
+<section class="fleet-sec" id="fleet">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow" style="color:var(--gold-2)">Our vehicles</div>
+      <h2 class="title">Pick the right car for your trip</h2>
+      <p>Late-model cars, professionally cleaned before every trip.</p>
+    </div>
+    <div class="fleet" id="fleetGrid"></div>
+  </div>
+</section>
+
+<!-- VIP -->
+<section id="vip">
+  <div class="wrap split">
+    <div class="split-img reveal"><div class="badge"><b>24/7</b><span>Dedicated chauffeur</span></div></div>
+    <div class="reveal">
+      <div class="eyebrow">Corporate & VIP</div>
+      <h2 class="title">Business travel, handled end to end</h2>
+      <p>For personal assistants, hotel concierges and company travel desks who need it done right the first time. A dedicated, discreet chauffeur in a Mercedes-Benz S-Class or Toyota Alphard, briefed on your guest's schedule.</p>
+      <ul class="ticks">
+        <li>Suited, English-speaking, licensed chauffeurs</li>
+        <li>Real-time flight monitoring & name-board meet</li>
+        <li>Bottled water, Wi-Fi and phone chargers on board</li>
+        <li>Monthly invoicing for corporate accounts</li>
+      </ul>
+      <a href="#contact" class="btn btn-dark">Set up a corporate account →</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Why Perumal</div>
+      <h2 class="title">Why customers keep coming back</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item reveal"><b>01</b><h4>On time, always</h4><p>Chauffeurs arrive 15 minutes early for every booking.</p></div>
+      <div class="why-item reveal"><b>02</b><h4>Fixed fares</h4><p>Your price is confirmed upfront — no surge, no surprises.</p></div>
+      <div class="why-item reveal"><b>03</b><h4>Licensed drivers</h4><p>LTA-licensed, background-checked and courteous.</p></div>
+      <div class="why-item reveal"><b>04</b><h4>Child seats</h4><p>Infant, toddler and booster seats on request.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Kind words</div>
+      <h2 class="title">What our passengers say</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote reveal"><div class="stars">★★★★★</div><p>"Our flight landed an hour late and the driver was still there waiting with a smile. Spotless Alphard."</p><cite>— Sample review · Family trip</cite></div>
+      <div class="quote reveal"><div class="stars">★★★★★</div><p>"We use Perumal Transport for all our visiting directors. Professional every single time."</p><cite>— Sample review · Corporate client</cite></div>
+      <div class="quote reveal"><div class="stars">★★★★★</div><p>"Booked two Hiace vans for our wedding guests. Smooth, punctual and very fairly priced."</p><cite>— Sample review · Wedding</cite></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:#fff">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Questions</div>
+      <h2 class="title">Frequently asked</h2>
+    </div>
+    <div class="faq reveal">
+      <details open><summary>How do I book a ride?</summary><p>Fill in the booking form above and tap "Send via WhatsApp", or message/call us directly. We reply with your fare and confirm the booking.</p></details>
+      <details><summary>How much waiting time is free at the airport?</summary><p>Arrivals include 60 minutes of free waiting from the actual landing time. Other pickups include 15 minutes. Extra waiting is charged in 15-minute blocks.</p></details>
+      <details><summary>Do you provide child seats?</summary><p>Yes — infant, child and booster seats are available on request. Please mention the child's age when booking.</p></details>
+      <details><summary>How can I pay?</summary><p>PayNow, bank transfer, credit card or cash. Corporate clients can pay by monthly invoice.</p></details>
+      <details><summary>Can I cancel or change my booking?</summary><p>Free cancellation up to 12 hours before pickup. Changes are welcome anytime — just message us.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+  <div class="wrap reveal">
+    <div class="eyebrow" style="justify-content:center">Available 24 hours · 7 days</div>
+    <h2>Ready to ride with Perumal?</h2>
+    <p>Call, WhatsApp or email us — we usually reply within minutes.</p>
+    <div class="hero-actions">
+      <a href="tel:+6580000000" class="btn btn-line">Call +65 8000 0000</a>
+      <a href="https://wa.me/6580000000" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp Us</a>
+      <a href="mailto:bookings@perumaltransport.sg" class="btn btn-gold">Email Us</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" class="logo"><div class="logo-mark">P</div><div class="logo-text">PERUMAL<small>TRANSPORT · SG</small></div></a>
+        <p>Private chauffeur, airport transfer and group transport services in Singapore.</p>
+      </div>
+      <div><h5>Services</h5><ul><li><a href="#services">Airport Transfers</a></li><li><a href="#services">Hourly Hire</a></li><li><a href="#services">Point-to-Point</a></li><li><a href="#services">Group & Events</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="#vip">Corporate & VIP</a></li><li><a href="#fleet">Our Fleet</a></li><li><a href="#faq">FAQs</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h5>Contact</h5><ul>
+        <li>Perumal Transport Pte. Ltd.</li>
+        <li>[Your address], Singapore [postal code]</li>
+        <li><a href="tel:+6580000000">+65 8000 0000</a> (Call / WhatsApp)</li>
+        <li><a href="mailto:bookings@perumaltransport.sg">bookings@perumaltransport.sg</a></li>
+      </ul></div>
+    </div>
+    <div class="copy"><span>© <span id="yr"></span> Perumal Transport Pte. Ltd. All rights reserved.</span><span>UEN: [your UEN]</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/6580000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>
+</a>
+
+<script>
+  // ==== Change your WhatsApp number here (country code, no +) ====
+  const WHATSAPP = '6580000000';
+
+  const carSVG = (van) => van
+    ? `<svg viewBox="0 0 200 90" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 66V34c0-6 4-12 12-14l40-8h80c10 0 18 6 22 16l12 18c4 2 6 6 6 10v10H12z"/><path d="M66 16v28h108M100 16v28M134 16v28"/><circle cx="50" cy="68" r="12" fill="#0e2a4d"/><circle cx="158" cy="68" r="12" fill="#0e2a4d"/></svg>`
+    : `<svg viewBox="0 0 200 90" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 64v-10c0-6 4-10 10-11l30-5 24-18c4-3 9-4 14-4h42c6 0 11 2 15 6l20 18 22 4c6 1 9 5 9 10v10H8z"/><path d="M54 38l28-20h30v20zM118 18h22l20 20h-42z"/><circle cx="48" cy="66" r="12" fill="#0e2a4d"/><circle cx="156" cy="66" r="12" fill="#0e2a4d"/></svg>`;
+
+  const fleet = [
+    {cls:'Executive Sedan', name:'Mercedes-Benz E-Class', pax:3, bags:2, van:false},
+    {cls:'Luxury Sedan', name:'Mercedes-Benz S-Class', pax:3, bags:2, van:false},
+    {cls:'Premium MPV', name:'Toyota Alphard / Vellfire', pax:6, bags:4, van:true},
+    {cls:'Executive Van', name:'Mercedes-Benz V-Class', pax:6, bags:6, van:true},
+    {cls:'Group Van', name:'Toyota Hiace', pax:13, bags:10, van:true},
+    {cls:'Coach', name:'Mini Bus / Coach', pax:40, bags:30, van:true},
+  ];
+  document.getElementById('fleetGrid').innerHTML = fleet.map(c => `
+    <div class="car reveal">
+      <div class="car-img">${carSVG(c.van)}</div>
+      <div class="car-body">
+        <div class="cls">${c.cls}</div>
+        <h3>${c.name}</h3>
+        <div class="specs"><span>👤 Up to ${c.pax}</span><span>🧳 ${c.bags} bags</span></div>
+      </div>
+    </div>`).join('');
+
+  // Tabs
+  let type = 'Airport Arrival';
+  const $ = id => document.getElementById(id);
+  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+    t.classList.add('active'); type = t.dataset.type;
+    const arr = type === 'Airport Arrival', dep = type === 'Airport Departure', hr = type === 'Hourly Hire';
+    $('flightWrap').classList.toggle('hidden', !(arr || dep));
+    $('hoursWrap').classList.toggle('hidden', !hr);
+    $('pickup').value = arr ? 'Changi Airport' : '';
+    $('drop').value = dep ? 'Changi Airport' : '';
+    $('pickup').placeholder = 'Hotel, address or postal code';
+    $('dropLbl').textContent = hr ? 'Itinerary / destinations' : 'Destination';
+  }));
+
+  // Min date = today
+  const today = new Date(); $('date').min = today.toISOString().split('T')[0];
+
+  // Submit → WhatsApp
+  $('bookingForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const req = ['name','phone','pickup','date','time'];
+    let ok = true;
+    req.forEach(id => { const el = $(id); const bad = !el.value.trim(); el.style.borderColor = bad ? '#c0392b' : ''; if (bad) ok = false; });
+    if (!ok) return;
+    const lines = [
+      `*New Booking – Perumal Transport*`,
+      `Service: ${type}`,
+      `Name: ${$('name').value}`,
+      `Phone: ${$('phone').value}`,
+      `Vehicle: ${$('vehicle').value}`,
+      `Pickup: ${$('pickup').value}`,
+      $('drop').value && `Destination: ${$('drop').value}`,
+      `Date/Time: ${$('date').value} ${$('time').value}`,
+      !$('flightWrap').classList.contains('hidden') && $('flight').value && `Flight: ${$('flight').value}`,
+      type === 'Hourly Hire' && `Hours: ${$('hours').value}`,
+      $('pax').value && `Pax/Bags: ${$('pax').value}`,
+      $('notes').value && `Notes: ${$('notes').value}`,
+    ].filter(Boolean).join('\n');
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(lines)}`, '_blank');
+  });
+
+  // Header + menu
+  const header = document.querySelector('header');
+  const onScroll = () => header.classList.toggle('scrolled', scrollY > 40);
+  addEventListener('scroll', onScroll); onScroll();
+  $('burger').addEventListener('click', () => $('menu').classList.toggle('open'));
+  document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => $('menu').classList.remove('open')));
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  $('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
