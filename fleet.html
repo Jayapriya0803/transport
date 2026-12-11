@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vehicle Photos | Velox Transport Singapore</title>
+<meta name="description" content="Photos of Velox Transport vehicles: Toyota Hiace 13-seater, travel van and charter buses.">
+<link rel="icon" type="image/png" href="logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="scrolled">
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="Velox Transport home">
+      <img class="logo-mark" src="logo-icon.png" alt="">
+      <div class="logo-text">VELO<span>X</span><small>TRANSPORT · SG</small></div>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="fleet.html">Fleet</a></li>
+      <li><a href="index.html#fares">Fares</a></li>
+      <li><a href="index.html#reviews">Reviews</a></li>
+      <li><a href="careers.html">Careers</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+6580000000" class="btn btn-line">+65 8000 0000</a>
+      <a href="index.html#book" class="btn btn-gold">Book Now</a>
+      <button class="burger" id="burger" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow" style="justify-content:center">Our vehicles</div>
+    <h1 style="font-size:clamp(2.2rem,4.5vw,3.4rem)">Vehicle photos</h1>
+    <p>Take a closer look at the vans and buses you'll travel in.</p>
+  </div>
+</section>
+<section style="padding-top:40px;background:#fff">
+  <div class="wrap">
+    <div class="veh" id="hiace">
+      <div>
+        <div class="eyebrow">Group van</div>
+        <h2>Toyota Hiace 13-Seater</h2>
+        <p>Safe, comfortable and reliable. Ideal for airport groups, hotel transfers, staff shuttles and day trips.</p>
+        <ul class="chips"><li>👥 13 passengers</li><li>🧳 10 bags</li><li>❄️ Air-conditioned</li><li>✈️ Airport transfer</li><li>🌴 Excursions</li></ul>
+        <a href="index.html#book" class="btn btn-gold">Book the Hiace →</a>
+      </div>
+      <div>
+        <img class="feat-poster" src="images/hiace-poster.jpg" alt="Toyota Hiace 13-seater with interior views" style="margin-bottom:.8rem">
+        <div class="gallery">
+          <img src="images/hiace-front.jpg" alt="Hiace front view" loading="lazy">
+          <img src="images/hiace-interior.jpg" alt="Hiace interior seating" loading="lazy">
+          <img src="images/hiace-side.jpg" alt="Hiace side view" loading="lazy">
+          <img src="images/hiace-rear.jpg" alt="Hiace rear view" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="veh" id="travel-van">
+      <div>
+        <span class="pill">Photos coming soon</span>
+        <div class="eyebrow">Travel van</div>
+        <h2>[Travel Van model]</h2>
+        <p>[Short description: seats, luggage space, best uses.]</p>
+        <ul class="chips"><li>👥 [X] passengers</li><li>🧳 [X] bags</li></ul>
+        <a href="index.html#book" class="btn btn-gold">Book this van →</a>
+      </div>
+      <div class="gallery"><div class="ph-box"></div><div class="ph-box"></div><div class="ph-box"></div><div class="ph-box"></div></div>
+    </div>
+    <div class="veh" id="bus">
+      <div>
+        <span class="pill">Photos coming soon</span>
+        <div class="eyebrow">Bus charter</div>
+        <h2>[Bus model] [XX]-Seater</h2>
+        <p>For tour groups, school trips, weddings and company events.</p>
+        <ul class="chips"><li>👥 [XX] passengers</li><li>🧳 Large luggage hold</li></ul>
+        <a href="index.html#book" class="btn btn-gold">Charter a bus →</a>
+      </div>
+      <div class="gallery"><div class="ph-box"></div><div class="ph-box"></div><div class="ph-box"></div><div class="ph-box"></div></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="copy" style="border:0;padding:0"><span>© <span id="yr"></span> Velox Global Logistics &amp; Traders Pte. Ltd. · UEN 202610128R</span><span><a href="index.html">← Back to home</a> · <a href="tel:+6580000000">+65 8000 0000</a> · <a href="mailto:bookings@veloxtransport.sg">bookings@veloxtransport.sg</a></span></div>
+  </div>
+</footer>
+<script>
+  document.getElementById('burger').addEventListener('click', () => document.getElementById('menu').classList.toggle('open'));
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
