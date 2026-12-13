@@ -37,26 +37,43 @@
 
 <main id="main">
 <!-- HERO -->
-<section class="hero">
+<section class="hero" id="book">
   <div class="wrap hero-inner">
     <div class="reveal">
       <div class="eyebrow">Singapore · Van &amp; bus charter</div>
       <h1>Your ride across<br><em>Singapore</em>,<br>sorted.</h1>
-      <p class="lead">Airport transfers, hourly hire, tours and group charters in clean Toyota Hiace vans and buses. Clear fares, friendly drivers, booked in minutes on WhatsApp.</p>
+      <p class="lead">Vans and buses for airport transfers, tours and group trips. Fixed fares, booked on WhatsApp.</p>
       <div class="hero-actions">
         <a href="#book" class="btn btn-gold">Book Now</a>
-        <a href="#fares" class="btn btn-line">See Fares</a>
-      </div>
-      <div class="hero-stats">
-        <div><b>24/7</b><span>Available</span></div>
-        <div><b>13</b><span>Seater vans</span></div>
-        <div><b>Bus</b><span>Group charter</span></div>
+        <a href="https://wa.me/6580000000" class="btn btn-line" target="_blank" rel="noopener">WhatsApp Us</a>
       </div>
     </div>
-    <div class="hero-photo reveal">
-      <img src="images/hiace-front.jpg" alt="Velox Toyota Hiace van">
-      <div class="tag">Toyota Hiace<small>13-seater · private charter</small></div>
-    </div>
+    <form class="booking reveal" id="bookingForm" novalidate>
+      <h2>Get a quick quote</h2>
+      <p class="sub">We reply on WhatsApp with your price.</p>
+      <div class="field"><label for="service">I need</label>
+        <select id="service">
+          <option>Airport transfer</option>
+          <option>Van charter (Hiace, 13 seats)</option>
+          <option>Bus charter (large group)</option>
+          <option>Hourly hire</option>
+        </select>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="name">Name</label><input id="name" required placeholder="Full name"></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" type="tel" required placeholder="+65 ..."></div>
+      </div>
+      <div class="field"><label for="pickup">Pickup</label><input id="pickup" required placeholder="Airport, hotel or address"></div>
+      <div class="field"><label for="drop">Destination</label><input id="drop" placeholder="Where to?"></div>
+      <div class="grid2">
+        <div class="field"><label for="date">Date</label><input id="date" type="date" required></div>
+        <div class="field"><label for="time">Time</label><input id="time" type="time" required></div>
+      </div>
+      <div class="field"><label for="pax">Passengers</label><input id="pax" placeholder="e.g. 8 people, 6 bags"></div>
+      <button class="btn btn-dark" type="submit">Get My Quote on WhatsApp →</button>
+      <p class="note">Need a ride within 3 hours? Please call us.</p>
+    </form>
+    
   </div>
 </section>
 
@@ -66,14 +83,8 @@
     <div class="split-img reveal"><div class="badge"><b>24/7</b><span>Bookings &amp; support</span></div></div>
     <div class="reveal">
       <div class="eyebrow">About us</div>
-      <h2 class="title">A Singapore transport company you can count on</h2>
+      <h2 class="title">Simple, reliable transport in Singapore</h2>
       <p>Velox Transport is run by Velox Global Logistics &amp; Traders Pte. Ltd. (UEN 202610128R). We move travellers, families, tour groups and company staff around Singapore in well-kept vans and buses, driven by licensed, experienced drivers.</p>
-      <p>Our promise is simple: we turn up on time, agree the price before the trip, and look after every passenger.</p>
-      <div class="facts">
-        <div><b>On time</b><span>Every pickup</span></div>
-        <div><b>Fixed</b><span>Agreed fares</span></div>
-        <div><b>Licensed</b><span>Drivers</span></div>
-      </div>
       <a href="#book" class="btn btn-dark">Plan your trip →</a>
     </div>
   </div>
@@ -85,46 +96,29 @@
     <div class="head reveal">
       <div class="eyebrow">Our services</div>
       <h2 class="title">What we do and how we do it</h2>
-      <p>Tell us where and when. We confirm the vehicle and fare, send your driver's details before pickup, and get you there on time.</p>
+      <p>Tell us where and when. We confirm the fare, then send your driver's details.</p>
     </div>
     <div class="services">
       <div class="card reveal">
         <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 16l20-6-2-3-6 2-5-5-2 1 3 5-5 2-2-1-1 1 3 3z"/><path d="M3 21h18"/></svg></div>
         <h3>Airport Transfers</h3>
         <p>Pickup and drop-off at Changi and Seletar. We track your flight, so your driver is there even if you land early or late.</p>
-        <a href="#book" class="more">Book transfer →</a>
       </div>
       <div class="card reveal">
         <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="12" rx="2"/><path d="M2 11h20M6 17v2M18 17v2"/><circle cx="7" cy="14" r="1"/><circle cx="17" cy="14" r="1"/></svg></div>
         <h3>Bus Charter</h3>
         <p>Buses for tour groups, school trips, weddings, company events and conferences. One booking, one coordinator, the whole group moved.</p>
-        <a href="#book" class="more">Charter a bus →</a>
       </div>
       <div class="card reveal">
         <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2.5 1-4.5 4-4.5"/></svg></div>
         <h3>Van Charter</h3>
         <p>A 13-seater Toyota Hiace for families and small groups with luggage. Ideal for hotel transfers and day trips.</p>
-        <a href="#fleet" class="more">See the van →</a>
       </div>
       <div class="card reveal">
         <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
         <h3>Hourly Hire</h3>
         <p>Vehicle and driver at your disposal for sightseeing, shopping or meetings. Go where you like, stop as often as you like.</p>
-        <a href="#book" class="more">Hire by hour →</a>
-      </div>
-      <div class="card reveal">
-        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></div>
-        <h3>Staff Shuttle</h3>
-        <p>Daily staff and worker transport for companies, with monthly invoicing for regular clients.</p>
-        <a href="#book" class="more">Get a quote →</a>
-      </div>
-      <div class="card reveal">
-        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a4 4 0 000-8h-4a4 4 0 010-8h6"/></svg></div>
-        <h3>Point-to-Point &amp; Tours</h3>
-        <p>Fixed-fare rides anywhere on the island, plus sightseeing tours and trips to Johor Bahru.</p>
-        <a href="#tourists" class="more">Tour ideas →</a>
-      </div>
-    </div>
+      </div></div>
   </div>
 </section>
 
@@ -203,10 +197,6 @@
       <div class="tip reveal"><b>3</b><h4>Explore your way</h4><p>Hire by the hour to see the sights. Your driver waits at each stop, so there's no searching for taxis.</p></div>
       <div class="tip reveal"><b>4</b><h4>Pay easily</h4><p>Cash, PayNow or bank transfer. [Card payments: confirm]. Ask us anything on WhatsApp, 24/7.</p></div>
     </div>
-    <ul class="places reveal">
-      <li>🌳 Gardens by the Bay</li><li>🏝️ Sentosa</li><li>🌊 Marina Bay Sands</li><li>💧 Jewel Changi</li>
-      <li>🦁 Singapore Zoo &amp; Night Safari</li><li>🛍️ Orchard Road</li><li>🏮 Chinatown &amp; Little India</li><li>🇲🇾 Day trip to Johor Bahru</li>
-    </ul>
   </div>
 </section>
 
@@ -241,60 +231,18 @@
 </section>
 
 <!-- 5. BOOKING -->
-<section class="book-sec" id="book">
-  <div class="wrap book-grid">
+<section class="book-sec" id="contact">
+  <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow" style="color:var(--gold-2)">Book your ride</div>
-      <h2 class="title">Book in 2 minutes</h2>
-      <p class="lead">Fill in the form and it opens WhatsApp with your trip details. We reply with your fare and confirm, usually within minutes.</p>
+      <div class="eyebrow" style="color:var(--gold-2)">Contact us</div>
+      <h2 class="title">Questions? Talk to us</h2>
+      <p class="lead">Call or message us any time, 24 hours a day.</p>
       <ul class="contact-list">
         <li><span>Call / WhatsApp</span><a href="tel:+6580000000">+65 8000 0000</a></li>
         <li><span>Email</span><a href="mailto:bookings@veloxtransport.sg">bookings@veloxtransport.sg</a></li>
         <li><span>Hours</span>24 hours · 7 days</li>
       </ul>
-      <div class="steps">
-        <div class="step"><span>1</span><div><h4>Send your trip</h4><p>Use the form or WhatsApp us.</p></div></div>
-        <div class="step"><span>2</span><div><h4>Get a fixed price</h4><p>We confirm the fare and vehicle.</p></div></div>
-        <div class="step"><span>3</span><div><h4>Ride</h4><p>Driver details arrive before pickup.</p></div></div>
-      </div>
     </div>
-
-    <form class="booking reveal" id="bookingForm" novalidate>
-      <h2>Get a quick quote</h2>
-      <p class="sub">We reply on WhatsApp with your price.</p>
-      <div class="tabs" role="tablist">
-        <button type="button" class="tab active" data-type="Airport Arrival">Arrival</button>
-        <button type="button" class="tab" data-type="Airport Departure">Departure</button>
-        <button type="button" class="tab" data-type="Point-to-Point">Point to Point</button>
-        <button type="button" class="tab" data-type="Hourly Hire / Charter">Hourly / Charter</button>
-      </div>
-      <div class="grid2">
-        <div class="field"><label for="name">Passenger name</label><input id="name" required placeholder="Full name"></div>
-        <div class="field"><label for="phone">Phone</label><input id="phone" type="tel" required placeholder="+65 ..."></div>
-      </div>
-      <div class="field"><label for="vehicle">Vehicle</label>
-        <select id="vehicle">
-          <option>Toyota Hiace (up to 13 pax)</option>
-          <option>Travel Van</option>
-          <option>Bus Charter (large group)</option>
-          <option>Not sure, please advise</option>
-        </select>
-      </div>
-      <div class="field"><label for="pickup">Pickup</label><input id="pickup" required value="Changi Airport"></div>
-      <div class="field"><label for="drop" id="dropLbl">Destination</label><input id="drop" placeholder="Hotel, address or postal code"></div>
-      <div class="grid2">
-        <div class="field"><label for="date">Date</label><input id="date" type="date" required></div>
-        <div class="field"><label for="time">Time</label><input id="time" type="time" required></div>
-      </div>
-      <div class="grid2">
-        <div class="field" id="flightWrap"><label for="flight">Flight no.</label><input id="flight" placeholder="e.g. SQ 321"></div>
-        <div class="field hidden" id="hoursWrap"><label for="hours">Hours</label><input id="hours" type="number" min="1" value="3"></div>
-        <div class="field"><label for="pax">Passengers / Bags</label><input id="pax" placeholder="e.g. 8 pax, 6 bags"></div>
-      </div>
-      <div class="field"><label for="notes">Notes (child seat, extra stops…)</label><textarea id="notes" rows="2"></textarea></div>
-      <button class="btn btn-dark" type="submit">Get My Quote on WhatsApp →</button>
-      <p class="note">Times in Singapore (SGT). Need a ride within 3 hours? Call us directly.</p>
-    </form>
   </div>
 </section>
 </main>
@@ -333,21 +281,8 @@
   const $ = id => document.getElementById(id);
   const wa = text => window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank');
 
-  // Booking tabs
-  let type = 'Airport Arrival';
-  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
-    document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
-    t.classList.add('active'); type = t.dataset.type;
-    const arr = type === 'Airport Arrival', dep = type === 'Airport Departure', hr = type.startsWith('Hourly');
-    $('flightWrap').classList.toggle('hidden', !(arr || dep));
-    $('hoursWrap').classList.toggle('hidden', !hr);
-    $('pickup').value = arr ? 'Changi Airport' : '';
-    $('drop').value = dep ? 'Changi Airport' : '';
-    $('pickup').placeholder = 'Hotel, address or postal code';
-    $('dropLbl').textContent = hr ? 'Itinerary / destinations' : 'Destination';
-  }));
+  // Booking form
   $('date').min = new Date().toISOString().split('T')[0];
-
   $('bookingForm').addEventListener('submit', e => {
     e.preventDefault();
     let ok = true;
@@ -355,17 +290,13 @@
     if (!ok) return;
     wa([
       `*New Booking – Velox Transport*`,
-      `Service: ${type}`,
+      `Service: ${$('service').value}`,
       `Name: ${$('name').value}`,
       `Phone: ${$('phone').value}`,
-      `Vehicle: ${$('vehicle').value}`,
       `Pickup: ${$('pickup').value}`,
       $('drop').value && `Destination: ${$('drop').value}`,
       `Date/Time: ${$('date').value} ${$('time').value}`,
-      !$('flightWrap').classList.contains('hidden') && $('flight').value && `Flight: ${$('flight').value}`,
-      type.startsWith('Hourly') && `Hours: ${$('hours').value}`,
-      $('pax').value && `Pax/Bags: ${$('pax').value}`,
-      $('notes').value && `Notes: ${$('notes').value}`,
+      $('pax').value && `Passengers: ${$('pax').value}`,
     ].filter(Boolean).join('\n'));
   });
 

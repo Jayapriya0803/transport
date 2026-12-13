@@ -279,3 +279,9 @@
   @media (max-width:1000px){.fares{grid-template-columns:1fr 1fr}.tips{grid-template-columns:1fr 1fr}.book-grid,.veh{grid-template-columns:1fr;gap:2rem}}
   @media (max-width:640px){.fares,.tips,.facts{grid-template-columns:1fr}}
   .about .split-img{background:linear-gradient(180deg,transparent 50%,rgba(15,17,21,.6)),url('images/hiace-interior.jpg') center/cover,#174a4c}
+
+  /* quote form in hero */
+  .hero{min-height:0}
+  .hero-inner{padding:120px 0 70px;align-items:start}
+  .hero .booking{padding:1.6rem}
+  .hero .field{margin-bottom:.7rem}
